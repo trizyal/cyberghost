@@ -1,0 +1,53 @@
+/* ==========================================================================
+   SINGLE-FILE THEME CONFIGURATION
+   Edit ONLY this file to restyle your entire presentation.
+   Every layout, card, gradient, border, and animation reads these variables.
+   ========================================================================== */
+
+:root {
+  /* 1. SURFACES & TYPOGRAPHY */
+  --theme-bg: #020617;          /* Slide background */
+  --theme-surface: #09090b;     /* Card & panel background */
+  --theme-text: #f1f5f9;        /* Main headings & primary text */
+  --theme-muted: #cbd5e1;       /* Body copy & descriptions */
+  --theme-border-subtle: #1e293b;
+
+  /* 2. SEMANTIC ACCENT PALETTE (4 slots: a1, a2, a3, a4) */
+  --theme-a1: #22d3ee;          /* Accent 1 - Primary (Default: Cyan) */
+  --theme-a2: #e879f9;          /* Accent 2 - Secondary (Default: Fuchsia) */
+  --theme-a3: #c084fc;          /* Accent 3 - Tertiary (Default: Purple) */
+  --theme-a4: #2dd4bf;          /* Accent 4 - Quaternary (Default: Teal) */
+
+  /* 3. TEXT GRADIENTS */
+  --theme-grad-main: linear-gradient(90deg, var(--theme-a1), var(--theme-a2), var(--theme-a3));
+  --theme-grad-alt: linear-gradient(90deg, var(--theme-a4), var(--theme-a1), var(--theme-a2));
+  --theme-grad-hero: linear-gradient(90deg, var(--theme-a1), #ffffff, var(--theme-a2));
+
+  /* 4. GEOMETRY & PERSISTENT FRAME */
+  --theme-radius: 0px;          /* Set to 8px or 12px for rounded modern UI */
+  --theme-frame-inset: 12px;    /* Distance of outer HUD frame from screen edge */
+  --theme-frame-width: 2px;     /* Set to 0px to hide the outer border frame */
+  --theme-frame-color: color-mix(in srgb, var(--theme-a2) 30%, transparent);
+
+  /* 5. CLICK REVEAL ANIMATION */
+  --theme-click-duration: 350ms;
+  --theme-click-scale: 0.84;
+  --theme-click-easing: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* --------------------------------------------------------------------------
+   OPTIONAL PRESET EXAMPLE: Uncomment below to switch to a Warm Amber/Slate look
+   --------------------------------------------------------------------------
+*/
+/* :root {
+  --theme-bg: #0c0a09;
+  --theme-surface: #1c1917;
+  --theme-text: #fafaf9;
+  --theme-muted: #d6d3d1;
+  --theme-border-subtle: #292524;
+  --theme-a1: #f59e0b;
+  --theme-a2: #fb7185;
+  --theme-a3: #38bdf8;
+  --theme-a4: #34d399;
+  --theme-radius: 0px;
+} */

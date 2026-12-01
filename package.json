@@ -1,0 +1,16 @@
+{
+  "name": "slidev-modular-deck-template",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Reusable Slidev presentation template with single-file CSS theming and modular layouts/components.",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^53.2.1",
+    "@slidev/theme-default": "^0.25.0",
+    "vue": "^3.5.0"
+  }
+}

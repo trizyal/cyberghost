@@ -1,0 +1,163 @@
+@import './theme.css';
+
+/* Base Slide Canvas */
+.slidev-layout {
+  background-color: var(--theme-bg);
+  color: var(--theme-text);
+  overflow: hidden;
+}
+
+/* Persistent Outer Frame (mounted in global-top.vue) */
+.theme-frame {
+  position: fixed;
+  inset: var(--theme-frame-inset);
+  z-index: 30;
+  pointer-events: none;
+  border: var(--theme-frame-width) solid var(--theme-frame-color);
+  border-radius: var(--theme-radius);
+}
+
+/* Gradient Text Utilities */
+.text-grad {
+  background-image: var(--theme-grad-main);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-grad-alt {
+  background-image: var(--theme-grad-alt);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-grad-hero {
+  background-image: var(--theme-grad-hero);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Accent Slot Mapping (1..4) */
+[data-accent="1"] { --accent: var(--theme-a1); }
+[data-accent="2"] { --accent: var(--theme-a2); }
+[data-accent="3"] { --accent: var(--theme-a3); }
+[data-accent="4"] { --accent: var(--theme-a4); }
+
+.text-accent { color: var(--accent, var(--theme-a1)); }
+
+/* Reusable Card Variants (driven by --accent) */
+.deck-card {
+  border-radius: var(--theme-radius);
+  color: var(--theme-muted);
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.deck-card--accent {
+  background: color-mix(in srgb, var(--theme-surface) 65%, transparent);
+  border-top: 1px solid var(--theme-border-subtle);
+  border-right: 1px solid var(--theme-border-subtle);
+  border-bottom: 1px solid var(--theme-border-subtle);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.875rem;
+}
+
+.deck-card--tinted {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  border-top: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-right: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.875rem;
+}
+
+.deck-card--box {
+  background: color-mix(in srgb, var(--accent) 12%, var(--theme-bg));
+  border: 2px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  border-radius: var(--theme-radius);
+  padding: 1rem;
+}
+
+.deck-card--gradient {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--accent) 18%, var(--theme-bg)),
+    var(--theme-bg)
+  );
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  border-radius: var(--theme-radius);
+  padding: 1.25rem;
+}
+
+.deck-card--faq {
+  background: color-mix(in srgb, var(--theme-bg) 90%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: var(--theme-radius);
+  padding: 0.75rem;
+}
+
+.deck-card--ghost {
+  background: transparent;
+  border-left: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.5rem 0.75rem;
+}
+
+.deck-card--grad-bar {
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--accent) 16%, transparent),
+    transparent
+  );
+  border-left: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.875rem;
+}
+
+/* Badges, Panels & Contact Pills */
+.deck-panel {
+  background: color-mix(in srgb, var(--theme-surface) 65%, transparent);
+  border: 1px solid color-mix(in srgb, var(--theme-a2) 35%, transparent);
+  border-radius: var(--theme-radius);
+  padding: 0.75rem;
+}
+
+.deck-pill {
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent);
+  border-radius: var(--theme-radius);
+  color: var(--accent);
+  padding: 0.25rem 0.6rem;
+  font-size: 0.75rem;
+}
+
+.slidev-layout a.contact-pill {
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent) !important;
+  border-style: solid !important;
+  border-radius: var(--theme-radius);
+  background: color-mix(in srgb, var(--theme-surface) 85%, black);
+  text-decoration: none !important;
+  transition: box-shadow 200ms ease, transform 200ms ease;
+}
+
+.slidev-layout a.contact-pill:hover {
+  box-shadow: 0 0 20px color-mix(in srgb, var(--accent) 35%, transparent);
+  transform: translateY(-1px);
+}
+
+/* Automatic Springy Click Transitions for all v-click elements */
+.slidev-vclick-target {
+  transition:
+    opacity var(--theme-click-duration) var(--theme-click-easing),
+    transform var(--theme-click-duration) var(--theme-click-easing);
+}
+
+.slidev-vclick-hidden {
+  opacity: 0 !important;
+  transform: scale(var(--theme-click-scale));
+  pointer-events: none !important;
+}
