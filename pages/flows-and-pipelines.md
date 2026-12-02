@@ -20,7 +20,7 @@ accent: "2"
 </script>
 
 <h2 class="mb-4 text-3xl font-bold">
-  Step Flows &amp; <span class="text-grad-alt">Card Variants</span>
+  Step Flows &amp; <span class="text-grad-alt">Pipeline Bars</span>
 </h2>
 
 <div class="text-xs text-muted">

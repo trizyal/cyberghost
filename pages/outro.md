@@ -23,25 +23,25 @@ centerHeader: true
   </p>
 
   <div class="relative z-10 flex max-w-full flex-wrap justify-center gap-4">
-    <ContactPill
+    <Pill
       prefix="Email:"
       value="you@example.com"
       href="mailto:you@example.com"
       accent="1"
     />
-    <ContactPill
+    <Pill
       prefix="GitHub:"
       value="github.com/yourhandle"
       href="https://github.com"
       accent="3"
     />
-    <ContactPill
+    <Pill
       prefix="LinkedIn:"
       value="/in/yourhandle"
       href="https://linkedin.com"
       accent="2"
     />
-    <ContactPill
+    <Pill
       prefix="Live Deck:"
       value="slides.yourdomain.com"
       href="https://sli.dev"

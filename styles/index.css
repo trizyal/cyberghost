@@ -289,7 +289,7 @@
   padding: 0.875rem;
 }
 
-/* Badges, Panels & Contact Pills */
+/* Badges, Panels & Pills */
 .deck-panel {
   background: color-mix(in srgb, var(--theme-surface) 65%, transparent);
   border: 1px solid
@@ -317,7 +317,7 @@
   border-radius: var(--theme-radius);
 }
 
-.slidev-layout a.contact-pill {
+.slidev-layout a.pill {
   border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent) !important;
   border-style: solid !important;
   border-radius: var(--theme-radius);
@@ -328,7 +328,7 @@
     transform 200ms ease;
 }
 
-.slidev-layout a.contact-pill:hover {
+.slidev-layout a.pill:hover {
   box-shadow: 0 0 20px color-mix(in srgb, var(--accent) 35%, transparent);
   transform: translateY(-1px);
 }

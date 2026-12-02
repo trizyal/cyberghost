@@ -18,7 +18,7 @@ withDefaults(
     :href="href || '#'"
     target="_blank"
     rel="noopener noreferrer"
-    class="contact-pill px-5 py-3 font-mono text-sm break-all"
+    class="pill px-5 py-3 font-mono text-sm break-all"
   >
     <span class="text-ink">{{ prefix }}</span>
     <span class="ml-1.5 text-accent">{{ value }}</span>
