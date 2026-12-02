@@ -21,7 +21,7 @@ accent: "3"
   </DeckCard>
 
   <DeckCard
-    v-click="2"
+    v-click="1"
     accent="1"
     variant="grad-bar"
     title="grad-bar"
@@ -32,7 +32,7 @@ accent: "3"
   </DeckCard>
 
   <DeckCard
-    v-click="3"
+    v-click="1"
     accent="2"
     variant="accent"
     title="accent"
@@ -43,7 +43,7 @@ accent: "3"
   </DeckCard>
 
   <DeckCard
-    v-click="4"
+    v-click="1"
     accent="4"
     variant="tinted"
     title="tinted"
@@ -54,7 +54,7 @@ accent: "3"
   </DeckCard>
 
   <DeckCard
-    v-click="5"
+    v-click="1"
     accent="2"
     variant="gradient"
     title="gradient"
@@ -65,7 +65,7 @@ accent: "3"
   </DeckCard>
 
   <DeckCard
-    v-click="6"
+    v-click="1"
     accent="3"
     variant="ghost"
     title="ghost"
