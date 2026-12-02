@@ -135,6 +135,12 @@
   font-size: 0.75rem;
 }
 
+/* Theme-aware inline code (skips fenced/pre code blocks) */
+.slidev-layout :not(pre) > code {
+  background-color: color-mix(in srgb, var(--theme-surface) 80%, var(--theme-bg));
+  border-radius: var(--theme-radius);
+}
+
 .slidev-layout a.contact-pill {
   border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent) !important;
   border-style: solid !important;

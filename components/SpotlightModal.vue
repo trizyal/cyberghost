@@ -12,14 +12,14 @@ const props = withDefaults(defineProps<{
 <template>
   <div
     :data-accent="String(props.accent)"
-    class="fixed inset-6 z-40 flex items-center justify-center bg-black/85 p-6 backdrop-blur-sm"
+    class="fixed inset-6 z-40 flex items-center justify-center p-6 backdrop-blur-sm"
   >
     <div class="deck-panel flex max-h-full w-full max-w-3xl flex-col !p-3 shadow-2xl">
       <div v-if="srcs && srcs.length" class="grid grid-cols-2 gap-2 overflow-hidden">
         <div
           v-for="(item, idx) in srcs"
           :key="idx"
-          class="aspect-video bg-black/60 flex items-center justify-center overflow-hidden"
+          class="aspect-video bg-bg flex items-center justify-center overflow-hidden"
         >
           <img :src="item" class="h-full w-full object-cover" />
         </div>
