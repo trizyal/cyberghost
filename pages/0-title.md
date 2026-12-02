@@ -44,3 +44,12 @@ layout: deck-split
     </p>
   </div>
 </MediaFrame>
+
+<StackItem v-click="2">
+<ShaderModelFrame
+  src="/glb/Avocado.glb"
+  aspect="square"
+  accent="1"
+  label="01 // GLB_SHADER_PASS"
+/>
+</StackItem>
