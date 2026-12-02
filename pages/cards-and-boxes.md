@@ -1,6 +1,6 @@
 ---
 layout: deck-base
-tag: "04 // METRICS_AND_CARDS"
+tag: "04 // CARDS"
 accent: "3"
 ---
 
@@ -11,24 +11,11 @@ accent: "3"
 <div class="grid grid-cols-3 gap-4">
   <DeckCard
     v-click="1"
-    accent="3"
-    variant="faq"
-    title="faq"
-    label="DeckCard faq"
-  >
-    Use <code class="text-a3">variant="faq"</code> for accented border and
-    <code class="text-a3">theme-bg</code> as background.
-  </DeckCard>
-
-  <DeckCard
-    v-click="1"
     accent="1"
     variant="grad-bar"
     title="grad-bar"
     label="DeckCard grad-bar"
   >
-    Use <code class="text-a1">variant="grad-bar"</code> for
-    <span class="font-mono">mono</span> titles and black bg.
   </DeckCard>
 
   <DeckCard
@@ -38,8 +25,6 @@ accent: "3"
     title="accent"
     label="DeckCard accent"
   >
-    Use <code class="text-a2">variant="accent"</code> for the clean
-    left-bordered card style used in timelines and lists.
   </DeckCard>
 
   <DeckCard
@@ -49,19 +34,6 @@ accent: "3"
     title="tinted"
     label="DeckCard tinted"
   >
-    Use <code class="text-a4">variant="tinted"</code> for the bordered card
-    style.
-  </DeckCard>
-
-  <DeckCard
-    v-click="1"
-    accent="2"
-    variant="gradient"
-    title="gradient"
-    label="DeckCard gradient"
-  >
-    Omit <code class="text-a2">variant="gradient"</code> for the box with accent
-    borders and accented gradient background.
   </DeckCard>
 
   <DeckCard
@@ -71,7 +43,13 @@ accent: "3"
     title="ghost"
     label="DeckCard ghost"
   >
-    Omit <code class="text-a3">variant="ghost"</code> for the box with accent
-    left border and nox border or background.
+  </DeckCard>
+  <DeckCard
+    v-click="1"
+    accent="3"
+    variant="highlight"
+    title="highlight"
+    label="DeckCard highlight"
+  >
   </DeckCard>
 </div>

@@ -87,7 +87,28 @@
 
 .deck-card--box {
   background: color-mix(in srgb, var(--accent) 12%, var(--theme-bg));
-  border: 2px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  border-radius: var(--theme-radius);
+  padding: 1rem;
+}
+
+.deck-card--highlight {
+  background: color-mix(in srgb, var(--accent) 12%, var(--theme-bg));
+  border-left: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 1rem;
+}
+
+.deck-card--default {
+  background: color-mix(in srgb, var(--theme-bg) 90%, transparent);
+  border: 1px solid var(--theme-border-subtle);
+  border-radius: var(--theme-radius);
+  padding: 1rem;
+}
+
+.deck-card--surface {
+  background: color-mix(in srgb, var(--theme-surface) 65%, transparent);
+  border: 1px solid var(--theme-border-subtle);
   border-radius: var(--theme-radius);
   padding: 1rem;
 }
@@ -100,7 +121,7 @@
   );
   border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
   border-radius: var(--theme-radius);
-  padding: 1.25rem;
+  padding: 1rem;
 }
 
 .deck-card--faq {

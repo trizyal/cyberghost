@@ -1,12 +1,18 @@
 <script setup lang="ts">
 export type CardVariant =
+  // left-bar
   | "accent" // slate-border slate-background left-bar
   | "tinted" // accent-border background left-bar
+  | "ghost" // no-border no-background left-bar
+  | "grad-bar" // no-border gradient-background left-bar
+  | "highlight" // no-border background left-bar
+
+  // box
   | "box" // accent-border background
   | "gradient" // accent-border gradient-background
   | "faq" // accent-border no-background
-  | "ghost" // no-border no-background left-bar
-  | "grad-bar" // no-border gradient-background left-bar
+  | "default" // slate-border no-background
+  | "surface" // slate-border slate-background
 
 const props = withDefaults(
   defineProps<{
