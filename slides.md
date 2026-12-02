@@ -20,11 +20,11 @@ src: ./pages/split-and-stacks.md
 ---
 
 ---
-src: ./pages/metrics-and-faq.md
+src: ./pages/cards-and-boxes.md
 ---
 
 ---
-src: ./pages/flows-and-cards.md
+src: ./pages/flows-and-pipelines.md
 ---
 
 ---

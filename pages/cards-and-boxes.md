@@ -4,13 +4,9 @@ tag: "04 // METRICS_AND_CARDS"
 accent: "3"
 ---
 
-
-
 <h2 class="mb-4 text-3xl font-bold">
   Boxes &amp; <span class="text-grad">DeckCards</span>
 </h2>
-
-
 
 <div class="grid grid-cols-3 gap-4">
   <DeckCard v-click="1" accent="3" variant="faq" title="faq" label="DeckCard faq">
