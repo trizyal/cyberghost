@@ -1,13 +1,16 @@
 <script setup lang="ts">
-withDefaults(defineProps<{
-  tag?: string
-  accent?: '1' | '2' | '3' | '4' | 1 | 2 | 3 | 4
-  centerHeader?: boolean
-  class?: string
-}>(), {
-  accent: '1',
-  centerHeader: false,
-})
+withDefaults(
+  defineProps<{
+    tag?: string
+    accent?: "1" | "2" | "3" | "4" | 1 | 2 | 3 | 4
+    centerHeader?: boolean
+    class?: string
+  }>(),
+  {
+    accent: "1",
+    centerHeader: false,
+  },
+)
 </script>
 
 <template>

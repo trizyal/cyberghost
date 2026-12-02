@@ -1,7 +1,7 @@
 allowBuilds:
   esbuild: true
 permissions:
-  '@slidev/cli':
+  "@slidev/cli":
     skills: true
 skills:
   dirs:

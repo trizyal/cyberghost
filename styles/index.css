@@ -1,4 +1,4 @@
-@import './theme.css';
+@import "./theme.css";
 
 /* Base Slide Canvas */
 .slidev-layout {
@@ -40,12 +40,22 @@
 }
 
 /* Accent Slot Mapping (1..4) */
-[data-accent="1"] { --accent: var(--theme-a1); }
-[data-accent="2"] { --accent: var(--theme-a2); }
-[data-accent="3"] { --accent: var(--theme-a3); }
-[data-accent="4"] { --accent: var(--theme-a4); }
+[data-accent="1"] {
+  --accent: var(--theme-a1);
+}
+[data-accent="2"] {
+  --accent: var(--theme-a2);
+}
+[data-accent="3"] {
+  --accent: var(--theme-a3);
+}
+[data-accent="4"] {
+  --accent: var(--theme-a4);
+}
 
-.text-accent { color: var(--accent, var(--theme-a1)); }
+.text-accent {
+  color: var(--accent, var(--theme-a1));
+}
 
 /* Reusable Card Variants (driven by --accent) */
 .deck-card {
@@ -121,7 +131,8 @@
 /* Badges, Panels & Contact Pills */
 .deck-panel {
   background: color-mix(in srgb, var(--theme-surface) 65%, transparent);
-  border: 1px solid color-mix(in srgb, var(--accent, var(--theme-border)) 35%, transparent);
+  border: 1px solid
+    color-mix(in srgb, var(--accent, var(--theme-border)) 35%, transparent);
   border-radius: var(--theme-radius);
   padding: 0.75rem;
 }
@@ -137,7 +148,11 @@
 
 /* Theme-aware inline code (skips fenced/pre code blocks) */
 .slidev-layout :not(pre) > code {
-  background-color: color-mix(in srgb, var(--theme-surface) 80%, var(--theme-bg));
+  background-color: color-mix(
+    in srgb,
+    var(--theme-surface) 80%,
+    var(--theme-bg)
+  );
   border-radius: var(--theme-radius);
 }
 
@@ -147,7 +162,9 @@
   border-radius: var(--theme-radius);
   background: color-mix(in srgb, var(--theme-surface) 85%, black);
   text-decoration: none !important;
-  transition: box-shadow 200ms ease, transform 200ms ease;
+  transition:
+    box-shadow 200ms ease,
+    transform 200ms ease;
 }
 
 .slidev-layout a.contact-pill:hover {

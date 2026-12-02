@@ -16,17 +16,36 @@ centerHeader: true
     style="background: var(--theme-grad-main)"
   />
 
-  <h2 class="text-grad-hero mb-3 text-5xl font-bold">
-    Questions &amp; Links
-  </h2>
+  <h2 class="text-grad-hero mb-3 text-5xl font-bold">Questions &amp; Links</h2>
   <p class="mb-8 max-w-md text-sm text-muted">
-    Run <code class="text-a1">npm run build</code> to export static HTML/JS/CSS for GitHub Pages, Cloudflare Pages, or Vercel.
+    Run <code class="text-a1">npm run build</code> to export static HTML/JS/CSS
+    for GitHub Pages, Cloudflare Pages, or Vercel.
   </p>
 
   <div class="relative z-10 flex max-w-full flex-wrap justify-center gap-4">
-    <ContactPill prefix="Email:" value="you@example.com" href="mailto:you@example.com" accent="1" />
-    <ContactPill prefix="GitHub:" value="github.com/yourhandle" href="https://github.com" accent="3" />
-    <ContactPill prefix="LinkedIn:" value="/in/yourhandle" href="https://linkedin.com" accent="2" />
-    <ContactPill prefix="Live Deck:" value="slides.yourdomain.com" href="https://sli.dev" accent="4" />
+    <ContactPill
+      prefix="Email:"
+      value="you@example.com"
+      href="mailto:you@example.com"
+      accent="1"
+    />
+    <ContactPill
+      prefix="GitHub:"
+      value="github.com/yourhandle"
+      href="https://github.com"
+      accent="3"
+    />
+    <ContactPill
+      prefix="LinkedIn:"
+      value="/in/yourhandle"
+      href="https://linkedin.com"
+      accent="2"
+    />
+    <ContactPill
+      prefix="Live Deck:"
+      value="slides.yourdomain.com"
+      href="https://sli.dev"
+      accent="4"
+    />
   </div>
 </div>

@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
-import * as THREE from 'three'
-import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
+import { onBeforeUnmount, onMounted, ref, watch } from "vue"
+import * as THREE from "three"
+import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js"
 
 export interface ShaderInjection {
   uniforms?: Record<string, THREE.IUniform>
@@ -10,23 +10,26 @@ export interface ShaderInjection {
   cacheKey?: string
 }
 
-const props = withDefaults(defineProps<{
-  src?: string
-  label?: string
-  aspect?: 'landscape' | 'portrait' | 'square'
-  accent?: '1' | '2' | '3' | '4' | 1 | 2 | 3 | 4
-  shader?: ShaderInjection
-  autoRotate?: boolean
-}>(), {
-  aspect: 'landscape',
-  accent: '1',
-  autoRotate: true,
-})
+const props = withDefaults(
+  defineProps<{
+    src?: string
+    label?: string
+    aspect?: "landscape" | "portrait" | "square"
+    accent?: "1" | "2" | "3" | "4" | 1 | 2 | 3 | 4
+    shader?: ShaderInjection
+    autoRotate?: boolean
+  }>(),
+  {
+    aspect: "landscape",
+    accent: "1",
+    autoRotate: true,
+  },
+)
 
 const aspectClasses = {
-  landscape: 'aspect-video w-full max-w-md',
-  portrait: 'aspect-[3/4] h-80',
-  square: 'aspect-square h-72',
+  landscape: "aspect-video w-full max-w-md",
+  portrait: "aspect-[3/4] h-80",
+  square: "aspect-square h-72",
 }
 
 const DEFAULT_FRAGMENT_COMMON = /* glsl */ `
@@ -44,7 +47,7 @@ const DEFAULT_FRAGMENT_EFFECT = /* glsl */ `
 `
 
 function resolveCssColor(cssExpr: string, fallback: string): THREE.Color {
-  const probe = document.createElement('span')
+  const probe = document.createElement("span")
   probe.style.color = cssExpr
   document.body.appendChild(probe)
   const computed = getComputedStyle(probe).color
@@ -64,14 +67,12 @@ let loadToken = 0
 
 const sharedUniforms = {
   uTime: { value: 0 },
-  uAccent: { value: new THREE.Color('#22d3ee') },
+  uAccent: { value: new THREE.Color("#22d3ee") },
 }
 
 function syncAccentUniform() {
   if (!containerRef.value) return
-  sharedUniforms.uAccent.value.copy(
-    resolveCssColor('var(--accent)', '#22d3ee')
-  )
+  sharedUniforms.uAccent.value.copy(resolveCssColor("var(--accent)", "#22d3ee"))
 }
 
 function applyShaderToMaterial(mat: THREE.Material): THREE.Material {
@@ -79,7 +80,7 @@ function applyShaderToMaterial(mat: THREE.Material): THREE.Material {
   const extraUniforms = props.shader?.uniforms ?? {}
   const fragCommon = props.shader?.fragmentCommon ?? DEFAULT_FRAGMENT_COMMON
   const fragEffect = props.shader?.fragmentEffect ?? DEFAULT_FRAGMENT_EFFECT
-  const cacheKey = props.shader?.cacheKey ?? 'slidev-glb-pbr-shader-v1'
+  const cacheKey = props.shader?.cacheKey ?? "slidev-glb-pbr-shader-v1"
 
   cloned.onBeforeCompile = (shader) => {
     shader.uniforms.uTime = sharedUniforms.uTime
@@ -91,15 +92,15 @@ function applyShaderToMaterial(mat: THREE.Material): THREE.Material {
 
     if (fragCommon.trim()) {
       shader.fragmentShader = shader.fragmentShader.replace(
-        '#include <common>',
-        `#include <common>\n${fragCommon}`
+        "#include <common>",
+        `#include <common>\n${fragCommon}`,
       )
     }
 
     if (fragEffect.trim()) {
       shader.fragmentShader = shader.fragmentShader.replace(
-        '#include <dithering_fragment>',
-        `${fragEffect}\n#include <dithering_fragment>`
+        "#include <dithering_fragment>",
+        `${fragEffect}\n#include <dithering_fragment>`,
       )
     }
   }
@@ -222,12 +223,12 @@ onMounted(() => {
   renderer = new THREE.WebGLRenderer({
     antialias: true,
     alpha: true,
-    powerPreference: 'high-performance',
+    powerPreference: "high-performance",
   })
   renderer.outputColorSpace = THREE.SRGBColorSpace
   renderer.toneMapping = THREE.ACESFilmicToneMapping
   renderer.toneMappingExposure = 1.0
-  renderer.domElement.className = 'h-full w-full block'
+  renderer.domElement.className = "h-full w-full block"
   container.appendChild(renderer.domElement)
 
   updateViewportSize()
@@ -236,7 +237,7 @@ onMounted(() => {
 
   if (props.src) {
     loadGlbModel(props.src).catch((err) => {
-      console.error('Failed to load GLB/GLTF model:', err)
+      console.error("Failed to load GLB/GLTF model:", err)
     })
   }
 
@@ -262,21 +263,21 @@ watch(
     if (!scene || !camera) return
     if (nextSrc) {
       loadGlbModel(nextSrc).catch((err) => {
-        console.error('Failed to load GLB/GLTF model:', err)
+        console.error("Failed to load GLB/GLTF model:", err)
       })
     } else if (loadedRoot) {
       scene.remove(loadedRoot)
       disposeHierarchy(loadedRoot)
       loadedRoot = null
     }
-  }
+  },
 )
 
 watch(
   () => props.accent,
   () => {
     syncAccentUniform()
-  }
+  },
 )
 
 watch(
@@ -287,11 +288,11 @@ watch(
     const currentSrc = props.src
     if (currentSrc) {
       loadGlbModel(currentSrc).catch((err) => {
-        console.error('Failed to reload model with updated shader:', err)
+        console.error("Failed to reload model with updated shader:", err)
       })
     }
   },
-  { deep: true }
+  { deep: true },
 )
 
 onBeforeUnmount(() => {
@@ -318,19 +319,22 @@ onBeforeUnmount(() => {
     class="deck-panel flex flex-col overflow-hidden shadow-2xl !p-2"
     :class="aspectClasses[props.aspect]"
   >
-    <div class="relative flex-1 overflow-hidden bg-black/50 flex items-center justify-center">
-      <div
-        v-show="src"
-        ref="containerRef"
-        class="h-full w-full"
-      />
+    <div
+      class="relative flex-1 overflow-hidden bg-black/50 flex items-center justify-center"
+    >
+      <div v-show="src" ref="containerRef" class="h-full w-full" />
       <slot v-if="!src">
         <div class="p-4 text-center font-mono text-xs text-muted">
-          [ Drop <code class="text-accent">.glb</code> in <code class="text-accent">public/</code> and pass <code class="text-accent">src="..."</code> ]
+          [ Drop <code class="text-accent">.glb</code> in
+          <code class="text-accent">public/</code> and pass
+          <code class="text-accent">src="..."</code> ]
         </div>
       </slot>
     </div>
-    <div v-if="label" class="mt-1.5 flex items-center justify-between px-1 font-mono text-[10px]">
+    <div
+      v-if="label"
+      class="mt-1.5 flex items-center justify-between px-1 font-mono text-[10px]"
+    >
       <span class="text-accent">{{ label }}</span>
       <span class="text-muted opacity-60">VIEWPORT</span>
     </div>

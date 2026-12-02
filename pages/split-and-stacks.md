@@ -9,16 +9,38 @@ accent: "2"
 </h2>
 
 <div class="space-y-3">
-  <DeckCard v-click="1" accent="1" variant="tinted" label="01 // LEFT COLUMN (DEFAULT SLOT)">
-    Set <code class="text-a1">layout: deck-split</code> in the slide frontmatter. Everything above <code class="text-a1">::right::</code> renders in the 7-column left pane.
+  <DeckCard
+    v-click="1"
+    accent="1"
+    variant="tinted"
+    label="01 // LEFT COLUMN (DEFAULT SLOT)"
+  >
+    Set <code class="text-a1">layout: deck-split</code> in the slide
+    frontmatter. Everything above <code class="text-a1">::right::</code> renders
+    in the 7-column left pane.
   </DeckCard>
 
-  <DeckCard v-click="2" accent="2" variant="tinted" label="02 // LAYERED MEDIA (::right::)">
-    Wrap <code class="text-a2">&lt;MediaFrame&gt;</code> inside <code class="text-a2">&lt;StackItem :z="..." pose="..."&gt;</code> with matching <code class="text-a2">v-click</code> numbers to stack screenshots on each click.
+  <DeckCard
+    v-click="2"
+    accent="2"
+    variant="tinted"
+    label="02 // LAYERED MEDIA (::right::)"
+  >
+    Wrap <code class="text-a2">&lt;MediaFrame&gt;</code> inside
+    <code class="text-a2">&lt;StackItem :z="..." pose="..."&gt;</code> with
+    matching <code class="text-a2">v-click</code> numbers to stack screenshots
+    on each click.
   </DeckCard>
 
-  <DeckCard v-click="3" accent="4" variant="tinted" label="03 // FULL-SLIDE SPOTLIGHT (::overlay::)">
-    Place <code class="text-a4">&lt;SpotlightModal&gt;</code> under <code class="text-a4">::overlay::</code> to pop a full-screen comparison or meme over both columns (click once more to preview).
+  <DeckCard
+    v-click="3"
+    accent="4"
+    variant="tinted"
+    label="03 // FULL-SLIDE SPOTLIGHT (::overlay::)"
+  >
+    Place <code class="text-a4">&lt;SpotlightModal&gt;</code> under
+    <code class="text-a4">::overlay::</code> to pop a full-screen comparison or
+    meme over both columns (click once more to preview).
   </DeckCard>
 </div>
 

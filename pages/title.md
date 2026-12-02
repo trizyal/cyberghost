@@ -20,7 +20,10 @@ layout: deck-split
   </h1>
 
   <div class="mb-6 space-y-2 text-muted">
-    <p>&#10022; Edit <code class="text-a1">styles/theme.css</code> to reskin the entire deck at once.</p>
+    <p>
+      &#10022; Edit <code class="text-a1">styles/theme.css</code> to reskin the
+      entire deck at once.
+    </p>
     <p>&#10022; Assemble slides from reusable layouts and components.</p>
   </div>
 
@@ -40,16 +43,17 @@ layout: deck-split
   <div class="p-6 text-center font-mono text-xs space-y-2">
     <div class="text-a1 font-bold text-sm">CUSTOM COMPONENT SLOT</div>
     <p class="text-muted">
-      Replace <code class="text-a2">&lt;MediaFrame&gt;</code> with a live WebGL shader, video, or image from <code class="text-a1">public/</code>.
+      Replace <code class="text-a2">&lt;MediaFrame&gt;</code> with a live WebGL
+      shader, video, or image from <code class="text-a1">public/</code>.
     </p>
   </div>
 </MediaFrame>
 
 <StackItem v-click="2">
-<ShaderModelFrame
-  src="/glb/Avocado.glb"
-  aspect="square"
-  accent="1"
-  label="01 // GLB_SHADER_PASS"
-/>
+  <ShaderModelFrame
+    src="/glb/Avocado.glb"
+    aspect="square"
+    accent="1"
+    label="01 // GLB_SHADER_PASS"
+  />
 </StackItem>

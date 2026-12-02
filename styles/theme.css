@@ -4,14 +4,14 @@
    Every layout, card, gradient, border, and animation reads these variables.
    ========================================================================== */
 
-@import './palette.css';
+@import "./palette.css";
 
 :root {
   /* 1. SURFACES & TYPOGRAPHY */
-  --theme-bg: var(--slate-950);                 /* Slide background */
-  --theme-surface: var(--zinc-950);            /* Card & panel background */
-  --theme-text: var(--slate-100);              /* Main headings & primary text */
-  --theme-muted: var(--slate-300);             /* Body copy & descriptions */
+  --theme-bg: var(--slate-950); /* Slide background */
+  --theme-surface: var(--zinc-950); /* Card & panel background */
+  --theme-text: var(--slate-100); /* Main headings & primary text */
+  --theme-muted: var(--slate-300); /* Body copy & descriptions */
   --theme-border-subtle: var(--slate-800);
 
   /* 2. SEMANTIC ACCENT PALETTE (4 slots: a1, a2, a3, a4) */
@@ -23,14 +23,29 @@
   --theme-border: var(--fuchsia-400);
 
   /* 3. TEXT GRADIENTS */
-  --theme-grad-main: linear-gradient(90deg, var(--theme-a1), var(--theme-a2), var(--theme-a3));
-  --theme-grad-alt: linear-gradient(90deg, var(--theme-a4), var(--theme-a1), var(--theme-a2));
-  --theme-grad-hero: linear-gradient(90deg, var(--theme-a1), var(--theme-a3), var(--theme-a2));
+  --theme-grad-main: linear-gradient(
+    90deg,
+    var(--theme-a1),
+    var(--theme-a2),
+    var(--theme-a3)
+  );
+  --theme-grad-alt: linear-gradient(
+    90deg,
+    var(--theme-a4),
+    var(--theme-a1),
+    var(--theme-a2)
+  );
+  --theme-grad-hero: linear-gradient(
+    90deg,
+    var(--theme-a1),
+    var(--theme-a3),
+    var(--theme-a2)
+  );
 
   /* 4. GEOMETRY & PERSISTENT FRAME */
-  --theme-radius: 0px;          /* Set to 8px or 12px for rounded modern UI */
-  --theme-frame-inset: 12px;    /* Distance of outer HUD frame from screen edge */
-  --theme-frame-width: 2px;     /* Set to 0px to hide the outer border frame */
+  --theme-radius: 0px; /* Set to 8px or 12px for rounded modern UI */
+  --theme-frame-inset: 12px; /* Distance of outer HUD frame from screen edge */
+  --theme-frame-width: 2px; /* Set to 0px to hide the outer border frame */
   --theme-frame-color: color-mix(in srgb, var(--theme-border) 30%, transparent);
 
   /* 5. CLICK REVEAL ANIMATION */
@@ -44,15 +59,15 @@
    --------------------------------------------------------------------------
 */
 :root {
-  --theme-bg: var(--stone-950);                 /* Slide background */
-  --theme-surface: var(--stone-900);            /* Card & panel background */
-  --theme-text: var(--stone-50);                /* Main headings & primary text */
-  --theme-muted: var(--stone-300);              /* Body copy & descriptions */
+  --theme-bg: var(--stone-950); /* Slide background */
+  --theme-surface: var(--stone-900); /* Card & panel background */
+  --theme-text: var(--stone-50); /* Main headings & primary text */
+  --theme-muted: var(--stone-300); /* Body copy & descriptions */
   --theme-border-subtle: var(--stone-800);
-  --theme-a1: var(--violet-500);                 /* Accent 1 - Primary */
-  --theme-a2: var(--pink-400);                  /* Accent 2 - Secondary */
-  --theme-a3: var(--sky-400);                   /* Accent 3 - Tertiary */
-  --theme-a4: var(--emerald-400);               /* Accent 4 - Quaternary */
-  --theme-border:var(--theme-a2);
+  --theme-a1: var(--violet-500); /* Accent 1 - Primary */
+  --theme-a2: var(--pink-400); /* Accent 2 - Secondary */
+  --theme-a3: var(--sky-400); /* Accent 3 - Tertiary */
+  --theme-a4: var(--emerald-400); /* Accent 4 - Quaternary */
+  --theme-border: var(--theme-a2);
   --theme-radius: 0px;
 }

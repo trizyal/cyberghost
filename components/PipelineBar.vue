@@ -12,10 +12,10 @@ defineProps<{
 }>()
 
 const palette = [
-  'var(--theme-a3)',
-  'var(--theme-a2)',
-  'var(--theme-a4)',
-  'var(--theme-a1)',
+  "var(--theme-a3)",
+  "var(--theme-a2)",
+  "var(--theme-a4)",
+  "var(--theme-a1)",
 ]
 </script>
 

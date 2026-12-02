@@ -1,12 +1,15 @@
 <script setup lang="ts">
-withDefaults(defineProps<{
-  prefix: string
-  value: string
-  href?: string
-  accent?: '1' | '2' | '3' | '4' | 1 | 2 | 3 | 4
-}>(), {
-  accent: '1',
-})
+withDefaults(
+  defineProps<{
+    prefix: string
+    value: string
+    href?: string
+    accent?: "1" | "2" | "3" | "4" | 1 | 2 | 3 | 4
+  }>(),
+  {
+    accent: "1",
+  },
+)
 </script>
 
 <template>
