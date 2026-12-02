@@ -4,12 +4,12 @@ tag: "05 // TOP_RAIL_CARDS"
 accent: "1"
 ---
 
-<h2 class="mb-4 text-3xl font-bold">
+<h2 class="mb-2 text-3xl font-bold">
   <span class="text-grad">DeckCards</span>
   with top rail.
 </h2>
 
-<div class="grid grid-cols-3 gap-4">
+<div class="grid grid-cols-3 gap-2">
   <DeckCard
     v-click="1"
     accent="1"

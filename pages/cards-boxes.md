@@ -21,7 +21,7 @@ accent: "3"
 
   <DeckCard
     v-click="1"
-    accent="1"
+    accent="2"
     variant="grad"
     title="grad"
     label="DeckCard grad"
@@ -31,7 +31,7 @@ accent: "3"
 
   <DeckCard
     v-click="1"
-    accent="1"
+    accent="3"
     variant="surface"
     title="surface"
     label="DeckCard surface"
@@ -42,16 +42,6 @@ accent: "3"
   <DeckCard
     v-click="1"
     accent="1"
-    variant="framed"
-    title="framed"
-    label="DeckCard framed"
-  >
-    accent-border no-background
-  </DeckCard>
-
-  <DeckCard
-    v-click="1"
-    accent="2"
     variant="framed-tint"
     title="framed-tint"
     label="DeckCard framed-tint"
@@ -61,12 +51,32 @@ accent: "3"
 
   <DeckCard
     v-click="1"
-    accent="3"
+    accent="2"
     variant="framed-grad"
     title="framed-grad"
     label="DeckCard framed-grad"
   >
     accent-border gradient-background
+  </DeckCard>
+
+  <DeckCard
+    v-click="1"
+    accent="3"
+    variant="framed-surface"
+    title="framed-surface"
+    label="DeckCard framed-surface"
+  >
+    accent-border theme-surface-background
+  </DeckCard>
+
+  <DeckCard
+    v-click="1"
+    accent="1"
+    variant="framed"
+    title="framed"
+    label="DeckCard framed"
+  >
+    accent-border no-background
   </DeckCard>
 
   <DeckCard

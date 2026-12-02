@@ -112,6 +112,13 @@
   padding: 1rem;
 }
 
+.deck-card--framed-surface {
+  background: color-mix(in srgb, var(--theme-surface) 65%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  border-radius: var(--theme-radius);
+  padding: 1rem;
+}
+
 .deck-card--d-framed {
   background: color-mix(in srgb, var(--theme-bg) 90%, transparent);
   border: 1px solid var(--theme-subtle);

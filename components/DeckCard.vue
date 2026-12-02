@@ -9,6 +9,7 @@ export type CardVariant =
   | "framed" // accent-border no-background
   | "framed-tint" // accent-border accent-background
   | "framed-grad" // accent-border gradient-background
+  | "framed-surface" // accent-border theme-surface-background
   | "d-framed" // theme-subtle-border no-background
   | "d-framed-surface" // theme-subtle-border theme-surface-background
 
@@ -36,14 +37,14 @@ const props = withDefaults(
   defineProps<{
     accent?: "1" | "2" | "3" | "4" | 1 | 2 | 3 | 4
     variant?: CardVariant
-    headingSize?: "sm" | "lg"
+    headingSize?: "lg" | "sm"
     label?: string
     title?: string
   }>(),
   {
     accent: "1",
     variant: "framed",
-    headingSize: "sm",
+    headingSize: "lg",
   },
 )
 </script>
@@ -59,9 +60,11 @@ const props = withDefaults(
     </div>
     <h3
       v-if="title"
-      class="mt-1 mb-2 font-bold"
+      class="mt-1 mb-2 font-bold text-accent"
       :class="
-        props.headingSize === 'lg' ? 'text-lg text-ink' : 'text-sm text-accent'
+        props.headingSize === 'sm'
+          ? '!text-sm leading-tight'
+          : '!text-lg leading-snug'
       "
     >
       {{ title }}
