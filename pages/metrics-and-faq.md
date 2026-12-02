@@ -4,25 +4,13 @@ tag: "04 // METRICS_AND_CARDS"
 accent: "3"
 ---
 
-<script setup lang="ts">
-const budgetBreakdown = [
-  { name: 'STAGE A', weight: 2 },
-  { name: 'STAGE B', weight: 3 },
-  { name: 'BOTTLENECK', weight: 6 },
-  { name: 'POLISH', weight: 3 },
-]
-</script>
+
 
 <h2 class="mb-4 text-3xl font-bold">
-  Proportional Bars, Boxes &amp; <span class="text-grad">FAQ Cards</span>
+  Boxes &amp; <span class="text-grad">DeckCards</span>
 </h2>
 
-<PipelineBar
-  left-label="BUDGET BREAKDOWN // EXAMPLE_METRIC"
-  right-label="16.6 ms (60 FPS)"
-  :segments="budgetBreakdown"
-  class="mb-6"
-/>
+
 
 <div class="grid grid-cols-3 gap-4">
   <DeckCard v-click="1" accent="3" variant="faq" title="faq" label="DeckCard faq">
