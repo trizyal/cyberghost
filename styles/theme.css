@@ -20,6 +20,7 @@
   --theme-a2: var(--fuchsia-400);
   --theme-a3: var(--purple-400);
   --theme-a4: var(--teal-400);
+  --theme-border: var(--fuchsia-400);
 
   /* 3. TEXT GRADIENTS */
   --theme-grad-main: linear-gradient(90deg, var(--theme-a1), var(--theme-a2), var(--theme-a3));
@@ -30,7 +31,7 @@
   --theme-radius: 0px;          /* Set to 8px or 12px for rounded modern UI */
   --theme-frame-inset: 12px;    /* Distance of outer HUD frame from screen edge */
   --theme-frame-width: 2px;     /* Set to 0px to hide the outer border frame */
-  --theme-frame-color: color-mix(in srgb, var(--theme-a2) 30%, transparent);
+  --theme-frame-color: color-mix(in srgb, var(--theme-border) 30%, transparent);
 
   /* 5. CLICK REVEAL ANIMATION */
   --theme-click-duration: 350ms;
@@ -52,5 +53,6 @@
   --theme-a2: var(--pink-400);                  /* Accent 2 - Secondary */
   --theme-a3: var(--sky-400);                   /* Accent 3 - Tertiary */
   --theme-a4: var(--emerald-400);               /* Accent 4 - Quaternary */
+  --theme-border:var(--theme-a2);
   --theme-radius: 0px;
 }

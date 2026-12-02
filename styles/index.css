@@ -121,7 +121,7 @@
 /* Badges, Panels & Contact Pills */
 .deck-panel {
   background: color-mix(in srgb, var(--theme-surface) 65%, transparent);
-  border: 1px solid color-mix(in srgb, var(--theme-a2) 35%, transparent);
+  border: 1px solid color-mix(in srgb, var(--accent, var(--theme-border)) 35%, transparent);
   border-radius: var(--theme-radius);
   padding: 0.75rem;
 }
