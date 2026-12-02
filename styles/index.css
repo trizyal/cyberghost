@@ -317,20 +317,36 @@
   border-radius: var(--theme-radius);
 }
 
-.slidev-layout a.pill {
-  border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent) !important;
-  border-style: solid !important;
+.slidev-layout a.deck-link-pill {
   border-radius: var(--theme-radius);
-  background: color-mix(in srgb, var(--theme-surface) 85%, black);
   text-decoration: none !important;
   transition:
     box-shadow 200ms ease,
-    transform 200ms ease;
+    transform 200ms ease,
+    background-color 200ms ease;
 }
 
-.slidev-layout a.pill:hover {
+.slidev-layout a.deck-link-pill:hover {
   box-shadow: 0 0 20px color-mix(in srgb, var(--accent) 35%, transparent);
   transform: translateY(-1px);
+}
+
+/* Accent background with border */
+.slidev-layout a.deck-link-pill--tint-framed {
+  background: color-mix(in srgb, var(--accent) 14%, var(--theme-bg));
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent) !important;
+}
+
+/* Accent background without border */
+.slidev-layout a.deck-link-pill--tint {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border: 1px solid transparent !important;
+}
+
+/* No background, accent border */
+.slidev-layout a.deck-link-pill--framed {
+  background: transparent;
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent) !important;
 }
 
 /* Automatic Springy Click Transitions for all v-click elements */

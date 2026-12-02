@@ -28,24 +28,28 @@ centerHeader: true
       value="you@example.com"
       href="mailto:you@example.com"
       accent="1"
+      variant="tint-framed"
     />
     <Pill
       prefix="GitHub:"
       value="github.com/yourhandle"
       href="https://github.com"
       accent="3"
+      variant="tint"
     />
     <Pill
       prefix="LinkedIn:"
       value="/in/yourhandle"
       href="https://linkedin.com"
       accent="2"
+      variant="framed"
     />
     <Pill
       prefix="Live Deck:"
       value="slides.yourdomain.com"
       href="https://sli.dev"
       accent="4"
+      variant="tint-framed"
     />
   </div>
 </div>
