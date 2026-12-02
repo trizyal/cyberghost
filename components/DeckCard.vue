@@ -1,18 +1,26 @@
 <script setup lang="ts">
 export type CardVariant =
+  // unframed
+  | "tint" // no-border accent-background
+  | "grad" // no-border gradient-background
+  | "surface" //
+
   // framed
   | "framed" // accent-border no-background
   | "framed-tint" // accent-border accent-background
   | "framed-grad" // accent-border gradient-background
-  | "d-framed" // slate-border no-background
-  | "d-framed-surface" // slate-border surface-background
+  | "d-framed" // theme-subtle-border no-background
+  | "d-framed-surface" // theme-subtle-border theme-surface-background
 
   // rail
   | "rail" // left-bar no-border no-background
+  | "rail-framed" // left-bar accent-border no-background
   | "rail-tint" // left-bar no-border accent-background
-  | "rail-grad" // left-bar no-border gradient-background
   | "rail-framed-tint" // left-bar accent-border accent-background
-  | "rail-d-frame-surface" // left-bar slate-border surface-background
+  | "rail-grad" // left-bar no-border gradient-background
+  | "rail-framed-grad" // left-bar no-border gradient-background
+  | "rail-d-frame" // left-bar theme-subtle-border no-background
+  | "rail-d-frame-surface" // left-bar theme-subtle-border theme-surface-background
 
 const props = withDefaults(
   defineProps<{

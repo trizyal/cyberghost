@@ -12,7 +12,7 @@
   --theme-surface: var(--zinc-950); /* Card & panel background */
   --theme-text: var(--slate-100); /* Main headings & primary text */
   --theme-muted: var(--slate-300); /* Body copy & descriptions */
-  --theme-border-subtle: var(--slate-800);
+  --theme-subtle: var(--slate-800);
 
   /* 2. SEMANTIC ACCENT PALETTE (4 slots: a1, a2, a3, a4) */
   /* Semantic theme slots */
@@ -63,7 +63,7 @@
   --theme-surface: var(--stone-900); /* Card & panel background */
   --theme-text: var(--stone-50); /* Main headings & primary text */
   --theme-muted: var(--stone-300); /* Body copy & descriptions */
-  --theme-border-subtle: var(--stone-800);
+  --theme-subtle: var(--stone-800);
   --theme-a1: var(--violet-500); /* Accent 1 - Primary */
   --theme-a2: var(--pink-400); /* Accent 2 - Secondary */
   --theme-a3: var(--sky-400); /* Accent 3 - Tertiary */

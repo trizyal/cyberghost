@@ -65,6 +65,28 @@
   line-height: 1.5;
 }
 
+.deck-card--tint {
+  background: color-mix(in srgb, var(--accent) 12%, var(--theme-bg));
+  border-radius: var(--theme-radius);
+  padding: 1rem;
+}
+
+.deck-card--grad {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--accent) 18%, var(--theme-bg)),
+    var(--theme-bg)
+  );
+  border-radius: var(--theme-radius);
+  padding: 1rem;
+}
+
+.deck-card--surface {
+  background: color-mix(in srgb, var(--theme-surface) 65%, transparent);
+  border-radius: var(--theme-radius);
+  padding: 1rem;
+}
+
 .deck-card--framed {
   background: color-mix(in srgb, var(--theme-bg) 90%, transparent);
   border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
@@ -92,14 +114,14 @@
 
 .deck-card--d-framed {
   background: color-mix(in srgb, var(--theme-bg) 90%, transparent);
-  border: 1px solid var(--theme-border-subtle);
+  border: 1px solid var(--theme-subtle);
   border-radius: var(--theme-radius);
   padding: 1rem;
 }
 
 .deck-card--d-framed-surface {
   background: color-mix(in srgb, var(--theme-surface) 65%, transparent);
-  border: 1px solid var(--theme-border-subtle);
+  border: 1px solid var(--theme-subtle);
   border-radius: var(--theme-radius);
   padding: 1rem;
 }
@@ -110,12 +132,31 @@
   border-radius: var(--theme-radius);
   padding: 0.5rem 0.75rem;
 }
+.deck-card--rail-framed {
+  background: color-mix(in srgb, var(--theme-bg) 90%, transparent);
+  border-top: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-right: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.875rem;
+}
 
 .deck-card--rail-tint {
   background: color-mix(in srgb, var(--accent) 12%, var(--theme-bg));
   border-left: 4px solid var(--accent);
   border-radius: var(--theme-radius);
   padding: 1rem;
+}
+
+.deck-card--rail-framed-tint {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  border-top: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-right: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.875rem;
 }
 
 .deck-card--rail-grad {
@@ -129,8 +170,12 @@
   padding: 0.875rem;
 }
 
-.deck-card--rail-framed-tint {
-  background: color-mix(in srgb, var(--accent) 16%, transparent);
+.deck-card--rail-framed-grad {
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--accent) 16%, transparent),
+    transparent
+  );
   border-top: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
   border-right: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
   border-bottom: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
@@ -139,11 +184,21 @@
   padding: 0.875rem;
 }
 
+.deck-card--rail-d-frame {
+  background: transparent;
+  border-top: 1px solid var(--theme-subtle);
+  border-right: 1px solid var(--theme-subtle);
+  border-bottom: 1px solid var(--theme-subtle);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.875rem;
+}
+
 .deck-card--rail-d-frame-surface {
   background: color-mix(in srgb, var(--theme-surface) 65%, transparent);
-  border-top: 1px solid var(--theme-border-subtle);
-  border-right: 1px solid var(--theme-border-subtle);
-  border-bottom: 1px solid var(--theme-border-subtle);
+  border-top: 1px solid var(--theme-subtle);
+  border-right: 1px solid var(--theme-subtle);
+  border-bottom: 1px solid var(--theme-subtle);
   border-left: 4px solid var(--accent);
   border-radius: var(--theme-radius);
   padding: 0.875rem;
