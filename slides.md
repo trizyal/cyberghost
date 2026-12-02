@@ -20,11 +20,11 @@ src: ./pages/split-and-stacks.md
 ---
 
 ---
-src: ./pages/cards-and-boxes.md
+src: ./pages/cards-boxes.md
 ---
 
 ---
-src: ./pages/cards-continued.md
+src: ./pages/cards-left-rail.md
 ---
 
 ---

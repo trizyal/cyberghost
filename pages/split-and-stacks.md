@@ -12,7 +12,7 @@ accent: "2"
   <DeckCard
     v-click="1"
     accent="1"
-    variant="tinted"
+    variant="rail-framed-tint"
     label="01 // LEFT COLUMN (DEFAULT SLOT)"
   >
     Set <code class="text-a1">layout: deck-split</code> in the slide
@@ -23,7 +23,7 @@ accent: "2"
   <DeckCard
     v-click="2"
     accent="2"
-    variant="tinted"
+    variant="rail-framed-tint"
     label="02 // LAYERED MEDIA (::right::)"
   >
     Wrap <code class="text-a2">&lt;MediaFrame&gt;</code> inside
@@ -35,7 +35,7 @@ accent: "2"
   <DeckCard
     v-click="3"
     accent="4"
-    variant="tinted"
+    variant="rail-framed-tint"
     label="03 // FULL-SLIDE SPOTLIGHT (::overlay::)"
   >
     Place <code class="text-a4">&lt;SpotlightModal&gt;</code> under

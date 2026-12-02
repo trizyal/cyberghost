@@ -16,7 +16,7 @@ layout: deck-split
   </div>
 
   <h1 class="mb-4 text-5xl leading-tight font-bold tracking-tight">
-    Your Talk Title <span class="text-grad">Goes Right Here.</span>
+    The Title <span class="text-grad">Goes Right Here.</span>
   </h1>
 
   <div class="mb-6 space-y-2 text-muted">
