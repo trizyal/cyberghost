@@ -1,7 +1,7 @@
 ---
 layout: deck-base
-tag: "05 // CARDS"
-accent: "3"
+tag: "04 // RAIL_CARDS"
+accent: "4"
 ---
 
 <h2 class="mb-4 text-3xl font-bold">

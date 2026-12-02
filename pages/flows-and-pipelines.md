@@ -1,7 +1,7 @@
 ---
 layout: deck-base
-tag: "03 // FLOWS_AND_VARIANTS"
-accent: "4"
+tag: "06 // FLOWS_AND_VARIANTS"
+accent: "2"
 ---
 
 <script setup lang="ts">

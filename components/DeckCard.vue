@@ -22,6 +22,16 @@ export type CardVariant =
   | "rail-d-frame" // left-bar theme-subtle-border no-background
   | "rail-d-frame-surface" // left-bar theme-subtle-border theme-surface-background
 
+  // top rail
+  | "t-rail" // left-bar no-border no-background
+  | "t-rail-framed" // left-bar accent-border no-background
+  | "t-rail-tint" // left-bar no-border accent-background
+  | "t-rail-framed-tint" // left-bar accent-border accent-background
+  | "t-rail-grad" // left-bar no-border gradient-background
+  | "t-rail-framed-grad" // left-bar no-border gradient-background
+  | "t-rail-d-frame" // left-bar theme-subtle-border no-background
+  | "t-rail-d-frame-surface" // left-bar theme-subtle-border theme-surface-background
+
 const props = withDefaults(
   defineProps<{
     accent?: "1" | "2" | "3" | "4" | 1 | 2 | 3 | 4
@@ -32,7 +42,7 @@ const props = withDefaults(
   }>(),
   {
     accent: "1",
-    variant: "accent",
+    variant: "framed",
     headingSize: "sm",
   },
 )

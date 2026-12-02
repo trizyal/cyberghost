@@ -28,6 +28,10 @@ src: ./pages/cards-left-rail.md
 ---
 
 ---
+src: ./pages/cards-top-rail.md
+---
+
+---
 src: ./pages/flows-and-pipelines.md
 ---
 

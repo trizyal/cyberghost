@@ -204,6 +204,84 @@
   padding: 0.875rem;
 }
 
+.deck-card--t-rail {
+  background: transparent;
+  border-top: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.5rem 0.75rem;
+}
+.deck-card--t-rail-framed {
+  background: color-mix(in srgb, var(--theme-bg) 90%, transparent);
+  border-left: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-right: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.875rem;
+}
+
+.deck-card--t-rail-tint {
+  background: color-mix(in srgb, var(--accent) 12%, var(--theme-bg));
+  border-top: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 1rem;
+}
+
+.deck-card--t-rail-framed-tint {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  border-left: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-right: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.875rem;
+}
+
+.deck-card--t-rail-grad {
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--accent) 16%, transparent),
+    transparent
+  );
+  border-top: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.875rem;
+}
+
+.deck-card--t-rail-framed-grad {
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--accent) 16%, transparent),
+    transparent
+  );
+  border-left: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-right: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.875rem;
+}
+
+.deck-card--t-rail-d-frame {
+  background: transparent;
+  border-left: 1px solid var(--theme-subtle);
+  border-right: 1px solid var(--theme-subtle);
+  border-bottom: 1px solid var(--theme-subtle);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.875rem;
+}
+
+.deck-card--t-rail-d-frame-surface {
+  background: color-mix(in srgb, var(--theme-surface) 65%, transparent);
+  border-left: 1px solid var(--theme-subtle);
+  border-right: 1px solid var(--theme-subtle);
+  border-bottom: 1px solid var(--theme-subtle);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--theme-radius);
+  padding: 0.875rem;
+}
+
 /* Badges, Panels & Contact Pills */
 .deck-panel {
   background: color-mix(in srgb, var(--theme-surface) 65%, transparent);
