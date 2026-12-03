@@ -31,3 +31,31 @@ npx slidev build --base /talks/my-deck/
 ```
 
 Upload the generated `dist/` folder to any static host, and configure SPA fallback routing (`/* /index.html 200` on Cloudflare/Netlify or `404.html` copy on GitHub Pages).
+
+## Sample
+
+![slide-0](docs/01.png)
+![slide-0](docs/02.png)
+![slide-1](docs/11.png)
+![slide-2](docs/21.png)
+![slide-2](docs/22.png)
+![slide-3](docs/31.png)
+![slide-4](docs/41.png)
+![slide-5](docs/51.png)
+![slide-6](docs/61.png)
+![slide-7](docs/71.png)
+
+## License
+
+Copyright 2026 trizyal
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
